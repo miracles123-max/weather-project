@@ -25,10 +25,8 @@ async def root() -> Dict[str, str]:
         "message": "Welcome to Weather API",
         "status": "healthy",
         "version": "1.0.0",
-        "endpoints": {
-            "docs": "/docs",
-            "weather": "/weather/{city}"
-        }
+        "docs_url": "/docs",
+        "weather_endpoint": "/weather/{city}"
     }
 
 # Additional health check endpoint
